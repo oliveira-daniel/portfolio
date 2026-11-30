@@ -27,7 +27,7 @@
     "badges": ["CRM", "Prospecção", "LLMs"],
     "periodo": "2026–Atual",
     "experimental": false,
-    "contexto": "Consultoria voltada a operadoras de transporte urbano por ônibus e mobilidade urbana no Sul do Brasil (PR, SC, RS).",
+    "contexto": null,
     "papel": null,
     "resultado": null,
     "stack": ["Python", "FastAPI", "Streamlit", "Postgres + pgvector", "LLMs"],
