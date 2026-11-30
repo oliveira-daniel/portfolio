@@ -1,19 +1,18 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { Brain, BusFront, FlaskConical, GraduationCap, Workflow, ArrowUpRight, Star } from '@lucide/vue'
+import { Brain, BusFront, FlaskConical, GraduationCap, ArrowUpRight, Star } from '@lucide/vue'
 import GlassCard from '../components/GlassCard.vue'
 import BrandIcon from '../components/BrandIcon.vue'
 import portfolioItems from '../data/portfolio.json'
 import contato from '../data/contato.json'
 import brandIcons from '../data/brand-icons.json'
 
-const blocos = ['IA Aplicada', 'Produtos Educacionais', 'Transporte Urbano', 'Automações']
+const blocos = ['IA Aplicada e Automação', 'Produtos Educacionais', 'Transporte Urbano']
 
 const blocoIcons: Record<string, any> = {
-  'IA Aplicada': Brain,
+  'IA Aplicada e Automação': Brain,
   'Produtos Educacionais': GraduationCap,
   'Transporte Urbano': BusFront,
-  'Automações': Workflow,
 }
 
 const porBloco = computed(() => {

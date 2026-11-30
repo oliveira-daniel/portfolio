@@ -1,8 +1,29 @@
 [
   {
+    "name": "Radar-Concessoes",
+    "description": "Plataforma de inteligência de mercado para o setor de concessões públicas, impulsada por agentes de IA.",
+    "bloco": "IA Aplicada e Automação",
+    "badges": ["Concessões Públicas", "Multiagentes"],
+    "periodo": null,
+    "experimental": false,
+    "contexto": null,
+    "papel": null,
+    "resultado": null,
+    "stack": null,
+    "cliente": null,
+    "instituicao": null,
+    "imagem": null,
+    "link_demo": null,
+    "link_repo": null,
+    "link_artigo": null,
+    "link_externo": null,
+    "destaque": true,
+    "confidencial": false
+  },
+  {
     "name": "MAGMA Framework (Multi-Agent Generative Microlearning Architecture)",
     "description": "Plataforma e Framework para autoria de materiais didáticos multimidias, cursos, trilhas e módulos com técnicas de microlearning, adaptativo multi-domínio.",
-    "bloco": "IA Aplicada",
+    "bloco": "IA Aplicada e Automação",
     "badges": ["Multiagentes", "Microlearning", "Ensino"],
     "periodo": null,
     "experimental": false,
@@ -23,7 +44,7 @@
   {
     "name": "=Plux",
     "description": "Arquitetura multi-agentes aplicada para desenho de produtos e serviços, através de redes pert/cpm, criação de plano de trabalho e gerenciamento de projetos integrado ao OpenProject.",
-    "bloco": "IA Aplicada",
+    "bloco": "IA Aplicada e Automação",
     "badges": ["Multiagentes", "Gestão de Projetos"],
     "periodo": null,
     "experimental": false,
@@ -44,7 +65,7 @@
   {
     "name": "Fuzzy Logic Blueprint",
     "description": "Ferramenta para geração de bases de conhecimentos Fuzzy.",
-    "bloco": "IA Aplicada",
+    "bloco": "IA Aplicada e Automação",
     "badges": ["Lógica Fuzzy", "Sistemas Especialistas"],
     "periodo": null,
     "experimental": false,
@@ -65,7 +86,7 @@
   {
     "name": "Neuro-fuzzy Studio",
     "description": "Implementação completa de um sistema neuro-fuzzy adaptativo (ANFIS) aplicado à Qualificação de projetos de transporte público urbano.",
-    "bloco": "IA Aplicada",
+    "bloco": "IA Aplicada e Automação",
     "badges": ["ANFIS", "Transporte Público"],
     "periodo": null,
     "experimental": false,
@@ -231,30 +252,9 @@
     "confidencial": false
   },
   {
-    "name": "Radar-Concessoes",
-    "description": "Plataforma de inteligência de mercado para o setor de concessões públicas, impulsada por agentes de IA.",
-    "bloco": "Automações",
-    "badges": ["Concessões Públicas", "Multiagentes"],
-    "periodo": null,
-    "experimental": false,
-    "contexto": null,
-    "papel": null,
-    "resultado": null,
-    "stack": null,
-    "cliente": null,
-    "instituicao": null,
-    "imagem": null,
-    "link_demo": null,
-    "link_repo": null,
-    "link_artigo": null,
-    "link_externo": null,
-    "destaque": true,
-    "confidencial": false
-  },
-  {
     "name": "gerador_historias",
     "description": "Este projeto é um gerador de histórias de horror curtas que utiliza um sistema multiagentes e LLMs para ideação, criação de roteiros, prompts para imagens e narração.",
-    "bloco": "Automações",
+    "bloco": "IA Aplicada e Automação",
     "badges": ["LLMs", "Multiagentes", "Storytelling"],
     "periodo": null,
     "experimental": false,
@@ -275,7 +275,7 @@
   {
     "name": "cosmic-ppt-gen",
     "description": "Gerador de slides de apresentação em PowerPoint com IA.",
-    "bloco": "Automações",
+    "bloco": "IA Aplicada e Automação",
     "badges": ["IA Generativa", "Produtividade"],
     "periodo": null,
     "experimental": false,
@@ -296,7 +296,7 @@
   {
     "name": "deep_research",
     "description": "Ferramenta para pesquisa profunda na Web e análise de dados com IA.",
-    "bloco": "IA Aplicada",
+    "bloco": "IA Aplicada e Automação",
     "badges": ["LLMs", "Pesquisa Web"],
     "periodo": null,
     "experimental": true,
@@ -317,7 +317,7 @@
   {
     "name": "home-routine-tracker",
     "description": "Sistema de rastreamento de rotina doméstica com IA.",
-    "bloco": "IA Aplicada",
+    "bloco": "IA Aplicada e Automação",
     "badges": ["Bem-estar", "Rotina Doméstica"],
     "periodo": null,
     "experimental": true,
@@ -338,7 +338,7 @@
   {
     "name": "Prontuario Digital Automatizado",
     "description": "Sistema de prontuário digital, anamese para terapeutas ocupacionais, fonoaudiólogas e psicólogas.",
-    "bloco": "Automações",
+    "bloco": "IA Aplicada e Automação",
     "badges": ["IA Aplicada", "Saúde"],
     "periodo": null,
     "experimental": true,
@@ -359,7 +359,7 @@
   {
     "name": "Experimentos-RN",
     "description": "Este repositório reúne diversos experimentos pessoais relacionados a ciência de dados, aprendizado de máquina e redes neurais. O objetivo é explorar técnicas, testar ideias, consolidar aprendizados e compartilhar exemplos práticos de análise e modelagem de dados.",
-    "bloco": "IA Aplicada",
+    "bloco": "IA Aplicada e Automação",
     "badges": ["Redes Neurais", "Ciência de Dados"],
     "periodo": null,
     "experimental": true,
@@ -380,7 +380,7 @@
   {
     "name": "curador-digital-unigranrio",
     "description": "Prova de conceito para curadoria e geração de conteúdos automatizada.",
-    "bloco": "Automações",
+    "bloco": "IA Aplicada e Automação",
     "badges": ["Curadoria de Conteúdo", "IA Generativa"],
     "periodo": null,
     "experimental": true,
