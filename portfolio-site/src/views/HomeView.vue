@@ -107,16 +107,16 @@ const marcos = [
       <div class="grid gap-8 md:grid-cols-[1.6fr_1fr] md:items-start">
         <div>
           <p class="text-xs font-bold uppercase tracking-widest text-brand-green mb-3">
-            CTO, pesquisador e professor | IA aplicada, automação e otimização
+            ARQUITETO DE IA & PESQUISADOR | AGENTES DE IA, SISTEMAS MULTIAGENTES E LLMS
           </p>
           <h1 class="text-3xl md:text-4xl font-bold leading-tight text-brand-dark mb-4">
-            IA aplicada, automação e produtos digitais com impacto real.
+            Agentes de IA, automação e sistemas inteligentes com impacto real.
           </h1>
           <p class="text-base text-brand-dark/80 leading-relaxed mb-6">
-            Ajudo empresas e instituições a transformar conhecimento e processos complexos em
-            soluções de IA e automação. Com experiência executiva, técnica e acadêmica, atuo no
-            desenho e desenvolvimento de sistemas inteligentes, automações, plataformas e
-            produtos de ensino para contextos que exigem profundidade técnica e visão estratégica.
+            Projeto e desenvolvo arquiteturas multiagentes, soluções com LLMs e sistemas de IA híbrida 
+            que transformam processos complexos em software de produção. Unindo experiência prática de mercado, 
+            visão estratégica e rigor científico, atuo em projetos que exigem profundidade técnica, da concepção 
+            arquitetural à entrega.
           </p>
           <div class="flex flex-wrap gap-3 mb-5">
             <router-link
