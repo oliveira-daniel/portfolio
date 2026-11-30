@@ -25,7 +25,7 @@
     "description": "Plataforma multiagentes para CRM, prospecção e propostas de consultoria em mobilidade urbana: triagem de editais, briefing multimodal, orçamento determinístico, acervo técnico (declarado x registrado) e grafo de conhecimento.",
     "bloco": "IA Aplicada e Automação",
     "badges": ["CRM", "Prospecção", "LLMs"],
-    "periodo": "2026–Atual",
+    "periodo": null,
     "experimental": false,
     "contexto": null,
     "papel": null,
