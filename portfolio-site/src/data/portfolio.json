@@ -21,6 +21,27 @@
     "confidencial": false
   },
   {
+    "name": "Radar de Mercado",
+    "description": "Plataforma multiagentes para CRM, prospecção e propostas de consultoria em mobilidade urbana: triagem de editais, briefing multimodal, orçamento determinístico, acervo técnico (declarado x registrado) e grafo de conhecimento.",
+    "bloco": "IA Aplicada e Automação",
+    "badges": ["CRM", "Prospecção", "LLMs"],
+    "periodo": "2026–Atual",
+    "experimental": false,
+    "contexto": "Consultoria voltada a operadoras de transporte urbano por ônibus e mobilidade urbana no Sul do Brasil (PR, SC, RS).",
+    "papel": null,
+    "resultado": null,
+    "stack": ["Python", "FastAPI", "Streamlit", "Postgres + pgvector", "LLMs"],
+    "cliente": null,
+    "instituicao": null,
+    "imagem": null,
+    "link_demo": null,
+    "link_repo": null,
+    "link_artigo": null,
+    "link_externo": null,
+    "destaque": true,
+    "confidencial": true
+  },
+  {
     "name": "MAGMA Framework (Multi-Agent Generative Microlearning Architecture)",
     "description": "Plataforma e Framework para autoria de materiais didáticos multimidias, cursos, trilhas e módulos com técnicas de microlearning, adaptativo multi-domínio.",
     "bloco": "IA Aplicada e Automação",
