@@ -1,0 +1,5 @@
+.env
+__pycache__/
+
+# Conteúdo editorial local (repo público): não versionar
+postagens/
