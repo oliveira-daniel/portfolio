@@ -3,3 +3,4 @@ __pycache__/
 
 # Conteúdo editorial local (repo público): não versionar
 postagens/
+.opencode/skills/pauta-editorial/
