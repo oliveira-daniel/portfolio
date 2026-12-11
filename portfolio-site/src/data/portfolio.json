@@ -252,7 +252,7 @@
     "confidencial": false
   },
   {
-    "name": "Analise-viagens",
+    "name": "Análise de Viagens em Transporte Público por Ônibus",
     "description": "Algoritmos para análise de viagens e cálculo do número de frota mínima para operar o sistema de transporte público.",
     "bloco": "Transporte Urbano",
     "badges": ["Otimização", "Transporte Público"],
@@ -294,12 +294,12 @@
     "confidencial": false
   },
   {
-    "name": "gerador_historias",
+    "name": "Gerador de Histórias",
     "description": "Este projeto é um gerador de histórias de horror curtas que utiliza um sistema multiagentes e LLMs para ideação, criação de roteiros, prompts para imagens e narração.",
     "bloco": "IA Aplicada e Automação",
     "badges": ["LLMs", "Multiagentes", "Storytelling"],
     "periodo": null,
-    "experimental": false,
+    "experimental": true,
     "contexto": null,
     "papel": null,
     "resultado": null,
@@ -315,12 +315,12 @@
     "confidencial": false
   },
   {
-    "name": "cosmic-ppt-gen",
+    "name": "Gerador de Slides com IA",
     "description": "Gerador de slides de apresentação em PowerPoint com IA.",
     "bloco": "IA Aplicada e Automação",
     "badges": ["IA Generativa", "Produtividade"],
     "periodo": null,
-    "experimental": false,
+    "experimental": true,
     "contexto": null,
     "papel": null,
     "resultado": null,
@@ -336,7 +336,7 @@
     "confidencial": false
   },
   {
-    "name": "deep_research",
+    "name": "Pesquisa Profunda com IA",
     "description": "Ferramenta para pesquisa profunda na Web e análise de dados com IA.",
     "bloco": "IA Aplicada e Automação",
     "badges": ["LLMs", "Pesquisa Web"],
@@ -357,7 +357,7 @@
     "confidencial": false
   },
   {
-    "name": "home-routine-tracker",
+    "name": "Rastreador de Rotina Doméstica",
     "description": "Sistema de rastreamento de rotina doméstica com IA.",
     "bloco": "IA Aplicada e Automação",
     "badges": ["Bem-estar", "Rotina Doméstica"],
@@ -399,7 +399,7 @@
     "confidencial": false
   },
   {
-    "name": "Experimentos-RN",
+    "name": "Experimentos com Redes Neurais",
     "description": "Este repositório reúne diversos experimentos pessoais relacionados a ciência de dados, aprendizado de máquina e redes neurais. O objetivo é explorar técnicas, testar ideias, consolidar aprendizados e compartilhar exemplos práticos de análise e modelagem de dados.",
     "bloco": "IA Aplicada e Automação",
     "badges": ["Redes Neurais", "Ciência de Dados"],
@@ -420,7 +420,7 @@
     "confidencial": false
   },
   {
-    "name": "curador-digital-unigranrio",
+    "name": "Curadoria Digital Unigranrio",
     "description": "Prova de conceito para curadoria e geração de conteúdos automatizada.",
     "bloco": "IA Aplicada e Automação",
     "badges": ["Curadoria de Conteúdo", "IA Generativa"],
