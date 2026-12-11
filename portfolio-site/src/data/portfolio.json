@@ -42,6 +42,27 @@
     "confidencial": true
   },
   {
+    "name": "Licitação — Geração Assistida de Artefatos",
+    "description": "Geração assistida por agentes de IA de artefatos de licitação (edital, contrato, matriz de risco) a partir de ETP e TR, com base na Lei 14.133/2021.",
+    "bloco": "IA Aplicada e Automação",
+    "badges": ["Multiagentes", "Licitações Públicas", "FastAPI"],
+    "periodo": "2026–Atual",
+    "experimental": false,
+    "contexto": "Geração de artefatos de processos de licitação a partir de ETP e TR.",
+    "papel": null,
+    "resultado": null,
+    "stack": ["Python", "FastAPI", "Agno", "Postgres", "React", "Docker"],
+    "cliente": null,
+    "instituicao": null,
+    "imagem": null,
+    "link_demo": null,
+    "link_repo": null,
+    "link_artigo": null,
+    "link_externo": null,
+    "destaque": false,
+    "confidencial": true
+  },
+  {
     "name": "MAGMA Framework (Multi-Agent Generative Microlearning Architecture)",
     "description": "Plataforma e Framework para autoria de materiais didáticos multimidias, cursos, trilhas e módulos com técnicas de microlearning, adaptativo multi-domínio.",
     "bloco": "IA Aplicada e Automação",
