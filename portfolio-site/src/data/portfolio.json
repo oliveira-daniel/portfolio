@@ -42,7 +42,7 @@
     "confidencial": true
   },
   {
-    "name": "Licitação — Geração Assistida de Artefatos",
+    "name": "Geração Assistida de Artefatos para Licitações",
     "description": "Geração assistida por agentes de IA de artefatos de licitação (edital, contrato, matriz de risco) a partir de ETP e TR, com base na Lei 14.133/2021.",
     "bloco": "IA Aplicada e Automação",
     "badges": ["Multiagentes", "Licitações Públicas", "FastAPI"],
