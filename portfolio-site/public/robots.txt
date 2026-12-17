@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oliveira-daniel.github.io/portfolio/sitemap.xml
