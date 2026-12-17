@@ -20,6 +20,8 @@ import pubs from '../data/publicacoes-ultimos-5-anos.json'
 import ori from '../data/orientacoes.json'
 import techIcons from '../data/tech-icons.json'
 
+const fotoUrl = `${import.meta.env.BASE_URL}foto-daniel.jpg`
+
 type TechIconPath = { d: string; fillRule?: string }
 type TechIcon = { label: string; path?: string; paths?: TechIconPath[]; viewBox?: string; hex: string }
 const icons = techIcons as Record<string, TechIcon>
@@ -156,13 +158,16 @@ const marcos = [
           </div>
         </div>
         <div class="shrink-0 relative">
-          <!-- Foto: adicionar `public/foto-daniel.jpg` e trocar o bloco interno por <img src="/foto-daniel.jpg" alt="Foto profissional de Daniel de Oliveira" class="w-full h-full object-cover rounded-[14px]" /> -->
           <div class="rounded-2xl bg-gradient-to-br from-brand-green via-brand-green/30 to-brand-yellow p-[2px] shadow-lg">
-            <div class="rounded-[14px] bg-brand-cream aspect-[4/3] md:aspect-[3/4] flex flex-col items-center justify-center text-center p-6">
-              <div class="w-20 h-20 rounded-full bg-brand-green/15 flex items-center justify-center text-3xl font-bold text-brand-green mb-3">
-                D
-              </div>
-              <p class="font-semibold text-brand-dark text-sm">Foto em breve</p>
+            <div class="rounded-[14px] overflow-hidden bg-brand-cream aspect-[4/3] md:aspect-[3/4]">
+              <img
+                :src="fotoUrl"
+                alt="Foto profissional de Daniel de Oliveira"
+                class="w-full h-full object-cover object-[center_20%]"
+                width="1200"
+                height="1600"
+                fetchpriority="high"
+              />
             </div>
           </div>
           <div class="absolute -bottom-4 left-4 glass rounded-full pl-1.5 pr-4 py-1.5 flex items-center gap-2 animate-float">
