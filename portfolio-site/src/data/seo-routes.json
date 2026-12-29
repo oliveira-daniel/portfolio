@@ -1,0 +1,37 @@
+{
+  "siteUrl": "https://oliveira-daniel.github.io/portfolio",
+  "image": "https://oliveira-daniel.github.io/portfolio/og-cover-v2.png",
+  "imageAlt": "Daniel de Oliveira - IA aplicada, agentes, RAG e pesquisa",
+  "routes": {
+    "home": {
+      "title": "Daniel Oliveira | Desenvolvedor e pesquisador em IA aplicada",
+      "description": "Agentes de IA, sistemas multiagentes, RAG e LLMs com Python e FastAPI. Desenvolvimento, automação e P&D aplicado para empresas e projetos.",
+      "path": "/"
+    },
+    "servicos": {
+      "title": "Serviços em IA, automação e P&D | Daniel Oliveira",
+      "description": "Consultoria e desenvolvimento em IA aplicada, agentes, RAG, automação, otimização e produtos digitais.",
+      "path": "/servicos/"
+    },
+    "projetos": {
+      "title": "Portfólio de IA, agentes e automação | Daniel Oliveira",
+      "description": "Projetos em inteligência artificial, RAG, sistemas multiagentes, prospecção, licitações e produtos educacionais.",
+      "path": "/projetos/"
+    },
+    "academico": {
+      "title": "Produção acadêmica e pesquisa | Daniel Oliveira",
+      "description": "Publicações, orientações, grupos de pesquisa e formação acadêmica de Daniel de Oliveira.",
+      "path": "/academico/"
+    },
+    "trajetoria": {
+      "title": "Trajetória profissional e acadêmica | Daniel Oliveira",
+      "description": "Carreira em tecnologia, IA aplicada, engenharia de software, ensino, coordenação e pesquisa desde 1998.",
+      "path": "/trajetoria/"
+    },
+    "blog": {
+      "title": "Artigos sobre agentes, RAG e arquitetura de IA | Daniel Oliveira",
+      "description": "Artigos técnicos de Daniel de Oliveira sobre agentes de IA, sistemas multiagentes, RAG, LLMs e arquitetura em produção.",
+      "path": "/blog/"
+    }
+  }
+}
