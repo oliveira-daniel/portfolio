@@ -157,7 +157,7 @@ def resumo_geral(pdf):
         "de Concessões Públicas, para inteligência regulatória com RAG e Qdrant. Também desenvolve um "
         "sistema spec-driven de geração de artefatos para licitações, com FastAPI, PostgreSQL, Agno e "
         "geração seção a seção. Doutor em Engenharia de Produção e Sistemas pela UFSC, com doutorado-sanduíche "
-        "no INSA-Rouen, França, e pós-doutorado em Engenharia e Gestão do Conhecimento. Disponível para oportunidades PJ ou CLT."
+        "no INSA-Rouen, França, e projeto de pós-doutorado em Engenharia e Gestão do Conhecimento. Disponível para oportunidades PJ ou CLT."
     )
 
 
@@ -171,7 +171,7 @@ def resumo_iob(pdf):
         "e respostas com fontes rastreáveis, além de sistemas multiagentes com tool calling e um sistema "
         "spec-driven para geração de artefatos de licitação. Experiência na separação entre regras determinísticas, "
         "contexto direto e decisões baseadas em LLM, com foco em auditabilidade, segurança, custo e validação humana. "
-        "Doutor em Engenharia de Produção e Sistemas pela UFSC e pós-doutorado em Engenharia e Gestão do Conhecimento. "
+        "Doutor em Engenharia de Produção e Sistemas pela UFSC e projeto de pós-doutorado em Engenharia e Gestão do Conhecimento. "
         "Disponível para CLT ou PJ."
     )
 
@@ -305,7 +305,7 @@ def outras_experiencias(pdf, compact=False):
     pdf.entry(
         "Sócio-gerente",
         "Digipro Informática Ltda, Lages/SC | 2002 - 2014",
-        ["Gestão e desenvolvimento de sistemas."],
+        ["Gestão de loja de informática e suprimentos, com oferta de cursos de informática e idiomas."],
     )
 
 
@@ -313,16 +313,16 @@ def formacao(pdf, compact=False):
     pdf.section("Formação acadêmica")
     if compact:
         pdf.body("Doutorado em Engenharia de Produção e Sistemas - UFSC, 2012-2017; doutorado-sanduíche no INSA-Rouen, França, 2014-2015.")
-        pdf.body("Pós-doutorado em Engenharia e Gestão do Conhecimento - UFSC, 2026-atual.")
+        pdf.body("Projeto de pós-doutorado em Engenharia e Gestão do Conhecimento - UFSC, 2026.")
         pdf.body("Mestrado em Computação Aplicada - Univali, 2008-2010. Bacharelado em Informática - Universidade do Planalto Catarinense, 2000-2006.")
         return
 
-    pdf.entry("Pós-doutorado em Engenharia e Gestão do Conhecimento", "UFSC | 2026 - atual", [])
     pdf.entry(
         "Doutorado em Engenharia de Produção e Sistemas",
         "UFSC | 2012 - 2017 | Doutorado-sanduíche no INSA-Rouen, França, 2014 - 2015",
         ["Tese em otimização e simulação de redes dinâmicas de transporte."],
     )
+    pdf.entry("Projeto de pós-doutorado em Engenharia e Gestão do Conhecimento", "UFSC | 2026", [])
     pdf.entry("Mestrado em Computação Aplicada", "Univali | 2008 - 2010", [])
     pdf.entry("Bacharelado em Informática", "Universidade do Planalto Catarinense | 2000 - 2006", [])
 
