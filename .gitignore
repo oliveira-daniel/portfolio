@@ -4,3 +4,6 @@ __pycache__/
 # Conteúdo editorial local (repo público): não versionar
 postagens/
 .opencode/skills/
+
+# Oportunidades, CVs e dados de candidaturas (dados pessoais): não versionar
+oportunidades/
